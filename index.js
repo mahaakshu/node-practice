@@ -1,0 +1,1 @@
+console.log("Node is running inside GitHub Codespaces 🚀");
